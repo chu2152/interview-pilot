@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>面试模拟官 InterviewPilot｜大学生多场景面试训练平台</title>
+  <meta name="description" content="面试模拟官 InterviewPilot 是面向大学生的企业面试、考公面试、考研复试模拟训练网站，支持题库筛选、语音输入、即时评分、收藏题、错题本、训练日历和数据看板。" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">跳到主要内容</a>
+
+  <header class="site-header" role="banner">
+    <a class="brand" href="#home" aria-label="返回首页">
+      <span class="brand-mark" aria-hidden="true">IP</span>
+      <span><strong>面试模拟官</strong><small>InterviewPilot</small></span>
+    </a>
+
+    <button id="menuBtn" class="btn ghost menu-btn" type="button" aria-expanded="false" aria-controls="siteNav">菜单</button>
+
+    <nav id="siteNav" aria-label="主导航">
+      <a href="#home">首页</a>
+      <a href="#guide">教程</a>
+      <a href="#plan">训练计划</a>
+      <a href="#sim">模拟训练</a>
+      <a href="#bank">题库</a>
+      <a href="#favorites">收藏/错题</a>
+      <a href="#reports">报告</a>
+      <a href="#dashboard">看板</a>
+      <a href="#content">说明</a>
+    </nav>
+
+    <div class="auth-area">
+      <span id="userBadge" aria-live="polite"></span>
+      <button id="themeBtn" class="btn ghost" type="button" aria-label="切换深浅色主题">切换主题</button>
+      <button id="loginOpenBtn" class="btn ghost" type="button">登录 / 注册</button>
+      <button id="logoutBtn" class="btn ghost hidden" type="button">退出</button>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <section id="home" class="page active" aria-labelledby="homeTitle">
+      <div class="home-final">
+        <section class="home-hero-final" aria-label="首页主视觉">
+          <div class="hero-copy-final">
+            <p class="eyebrow">InterviewPilot · 面试训练工具站</p>
+            <h1 id="homeTitle">把面试准备，变成一次可复盘的训练。</h1>
+            <p class="subtitle">面向大学生的企业面试、考公面试、考研复试模拟训练网站。</p>
+            <p class="lead">从训练计划、题库练习、语音作答，到即时评分、收藏错题、数据看板，帮助用户在正式面试前完成一次完整演练。</p>
+
+            <div class="hero-actions home-cta-row">
+              <a class="btn primary big" href="#plan">生成训练计划</a>
+              <a class="btn ghost big" href="#sim">开始模拟训练</a>
+            </div>
+
+            <div class="trust-row" aria-label="网站核心数据">
+              <div><strong>210</strong><span>训练题库</span></div>
+              <div><strong>21</strong><span>细分方向</span></div>
+              <div><strong>5</strong><span>回答模板</span></div>
+              <div><strong>0</strong><span>安装成本</span></div>
+            </div>
+          </div>
+
+          <div class="hero-visual-final" aria-label="产品界面预览">
+            <div class="floating-card plan-mini-card">
+              <span>今日计划</span>
+              <b>完成 5 道结构化训练题</b>
+              <div class="mini-progress"><i style="width:72%"></i></div>
+            </div>
+
+            <div class="main-preview-card">
+              <div class="preview-top">
+                <span></span><span></span><span></span>
+                <p>InterviewPilot / 模拟面试室</p>
+              </div>
+              <div class="preview-content">
+                <aside>
+                  <b>训练设置</b>
+                  <em>企业面试</em>
+                  <em>考公面试</em>
+                  <em>考研复试</em>
+                </aside>
+                <section>
+                  <div class="preview-tags">
+                    <span>语音输入</span><span>计时作答</span><span>模板辅助</span>
+                  </div>
+                  <div class="preview-question">
+                    <small>第 1 / 5 题</small>
+                    <strong>请介绍一次你解决复杂问题的经历。</strong>
+                  </div>
+                  <div class="preview-text">
+                    <i></i><i></i><i></i><i></i>
+                  </div>
+                </section>
+              </div>
+            </div>
+
+            <div class="floating-card score-mini-card">
+              <div class="mini-score">86</div>
+              <div>
+                <span>即时评分</span>
+                <b>逻辑清晰，案例可再具体</b>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="home-section-final" aria-labelledby="startTitle">
+          <div class="home-section-head">
+            <p class="eyebrow">Quick start</p>
+            <h2 id="startTitle">三步完成一次训练</h2>
+          </div>
+          <div class="quick-grid-final">
+            <article>
+              <span>01</span>
+              <h3>生成计划</h3>
+              <p>选择备考目标、周期和每日时间，获得可执行的训练安排。</p>
+              <a href="#plan">去生成</a>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>模拟作答</h3>
+              <p>按题库方向抽题，支持语音输入、模板辅助和计时练习。</p>
+              <a href="#sim">去训练</a>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>复盘提升</h3>
+              <p>保存报告，查看趋势、雷达图、收藏题和错题本。</p>
+              <a href="#dashboard">看数据</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="home-section-final" aria-labelledby="toolsTitle">
+          <div class="home-section-head">
+            <p class="eyebrow">Core features</p>
+            <h2 id="toolsTitle">核心功能一屏看懂</h2>
+          </div>
+          <div class="tool-showcase-final">
+            <article>
+              <div class="tool-icon">📅</div>
+              <h3>训练计划生成</h3>
+              <p>7 天、14 天、21 天训练路径，帮助用户从“随便刷题”变成“按阶段训练”。</p>
+            </article>
+            <article>
+              <div class="tool-icon">🧩</div>
+              <h3>回答模板辅助</h3>
+              <p>内置 STAR、结构化、复试、英语、项目经历模板，让回答更有条理。</p>
+            </article>
+            <article>
+              <div class="tool-icon">🎙️</div>
+              <h3>语音输入识别</h3>
+              <p>使用浏览器语音识别，将口头表达直接转成文本，更接近真实面试状态。</p>
+            </article>
+            <article>
+              <div class="tool-icon">📊</div>
+              <h3>数据看板复盘</h3>
+              <p>统计训练次数、平均分趋势、能力雷达图和训练类型分布。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="home-section-final home-value-final" aria-labelledby="valueTitle">
+          <div>
+            <p class="eyebrow">Why it matters</p>
+            <h2 id="valueTitle">解决面试准备中的真实问题</h2>
+            <p class="lead">很多同学并不是没有准备，而是准备过程零散：不知道练什么、回答没结构、练后不会复盘。本网站把训练过程拆成计划、作答、反馈、复盘四个环节，更适合长期使用和持续扩展。</p>
+          </div>
+          <div class="value-list-final">
+            <div><b>不会准备</b><span>用计划和题库明确练习方向</span></div>
+            <div><b>不会表达</b><span>用模板和语音练习提升结构感</span></div>
+            <div><b>不会复盘</b><span>用报告、错题和看板记录变化</span></div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="guide" class="page" aria-labelledby="guideTitle">
+      <div class="panel guide-panel">
+        <p class="eyebrow">First-time guide</p>
+        <h2 id="guideTitle">第一次使用教程</h2>
+        <p class="muted">建议按照下面 5 步完成一次完整训练。页面支持键盘操作，Tab 可切换控件，Enter 可激活按钮。</p>
+        <div class="guide-grid">
+          <article><b>1</b><h3>注册本地账号</h3><p>账号数据仅保存在当前浏览器，用于区分个人报告和训练记录。</p></article>
+          <article><b>2</b><h3>生成训练计划</h3><p>先根据目标和时间生成计划，再进入每日训练。</p></article>
+          <article><b>3</b><h3>使用模板作答</h3><p>根据题型选择 STAR、结构化、复试或英语模板。</p></article>
+          <article><b>4</b><h3>收藏与错题</h3><p>重要题目可收藏，低分或未答好的题目可加入错题本。</p></article>
+          <article><b>5</b><h3>查看数据看板</h3><p>通过训练趋势、维度雷达图和日历回顾训练效果。</p></article>
+        </div>
+        <div class="hero-actions">
+          <a class="btn primary" href="#sim">我知道了，开始训练</a>
+          <button id="resetGuideBtn" class="btn ghost" type="button">重新显示引导弹窗</button>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="plan" class="page" aria-labelledby="planTitle">
+      <div class="panel plan-hero">
+        <p class="eyebrow">Practice plan</p>
+        <h2 id="planTitle">训练计划生成</h2>
+        <p class="muted">选择你的目标和时间，系统会生成一个可执行的面试训练安排。计划保存在当前浏览器，适合 GitHub Pages 纯前端部署。</p>
+
+        <div class="plan-form">
+          <label for="planGoal">备考目标
+            <select id="planGoal">
+              <option value="enterprise">企业面试 / 校招实习</option>
+              <option value="public">考公 / 事业单位面试</option>
+              <option value="postgrad">考研复试</option>
+            </select>
+          </label>
+          <label for="planDays">准备周期
+            <select id="planDays">
+              <option value="7">7 天冲刺</option>
+              <option value="14">14 天强化</option>
+              <option value="21">21 天系统训练</option>
+            </select>
+          </label>
+          <label for="planTime">每日可用时间
+            <select id="planTime">
+              <option value="20">20 分钟</option>
+              <option value="40">40 分钟</option>
+              <option value="60">60 分钟及以上</option>
+            </select>
+          </label>
+          <button id="makePlanBtn" class="btn primary" type="button">生成训练计划</button>
+        </div>
+      </div>
+      <div id="planResult" class="plan-result" aria-live="polite"></div>
+    </section>
+
+    <section id="sim" class="page" aria-labelledby="simTitle">
+      <div class="layout">
+        <aside class="panel settings">
+          <h2 id="simTitle">训练设置</h2>
+          <label for="modeSelect">面试类型
+            <select id="modeSelect">
+              <option value="enterprise">企业面试</option>
+              <option value="public">考公面试</option>
+              <option value="postgrad">考研面试</option>
+            </select>
+          </label>
+          <label for="targetSelect">目标方向
+            <select id="targetSelect"></select>
+          </label>
+          <label for="difficultySelect">难度
+            <select id="difficultySelect">
+              <option value="all">全部难度</option>
+              <option value="基础">基础</option>
+              <option value="中等">中等</option>
+              <option value="较难">较难</option>
+            </select>
+          </label>
+          <label for="countSelect">题目数量
+            <select id="countSelect">
+              <option value="5">5 题</option>
+              <option value="8">8 题</option>
+              <option value="10">10 题</option>
+            </select>
+          </label>
+          <button id="startBtn" class="btn primary full" type="button">开始模拟训练</button>
+          <button id="randomBtn" class="btn ghost full" type="button">随机抽题练习</button>
+          <div class="hint-box">
+            <strong>快捷键</strong>
+            <p>Ctrl + Enter 提交评分；Alt + N 下一题；Alt + F 收藏当前题。</p>
+          </div>
+        </aside>
+
+        <section class="panel room">
+          <div class="room-head">
+            <div><strong id="progressText">尚未开始</strong><small id="questionMeta">请选择训练设置</small></div>
+            <div class="room-tools">
+              <span id="timerText" class="timer-pill" aria-live="polite">00:00</span>
+              <button id="voiceBtn" class="btn voice" type="button">开始语音输入</button>
+            </div>
+          </div>
+
+          <div id="questionBox" class="question-box" aria-live="polite">点击“开始模拟训练”后，这里会出现面试题。</div>
+
+          <div class="template-helper">
+            <label for="templateSelect">回答模板辅助
+              <select id="templateSelect">
+                <option value="star">企业 STAR：背景—任务—行动—结果</option>
+                <option value="structured">考公结构化：表态—分析—对策—总结</option>
+                <option value="postgrad">考研复试：动机—积累—计划—匹配</option>
+                <option value="english">英语面试：Point—Reason—Example—Plan</option>
+                <option value="project">项目经历：目标—职责—难点—成果</option>
+              </select>
+            </label>
+            <button id="templateBtn" class="btn ghost" type="button">插入所选模板</button>
+          </div>
+          <div class="actions compact">
+            <button id="favoriteBtn" class="btn ghost" type="button">收藏当前题</button>
+            <button id="wrongBtn" class="btn ghost" type="button">加入错题本</button>
+          </div>
+
+          <label for="answerInput">我的回答
+            <textarea id="answerInput" rows="8" placeholder="可以点击语音输入，也可以直接键盘输入。建议按“观点—理由—例子—总结”组织回答。"></textarea>
+          </label>
+
+          <div class="actions">
+            <button id="submitBtn" class="btn primary" type="button">提交评分</button>
+            <button id="followBtn" class="btn ghost" type="button">生成追问</button>
+            <button id="nextBtn" class="btn ghost" type="button">下一题</button>
+            <button id="finishBtn" class="btn danger" type="button">保存本次报告</button>
+          </div>
+
+          <div id="feedbackBox" aria-live="polite"></div>
+        </section>
+      </div>
+    </section>
+
+    <section id="bank" class="page" aria-labelledby="bankTitle">
+      <div class="panel">
+        <p class="eyebrow">Question bank</p>
+        <h2 id="bankTitle">题库中心</h2>
+        <p class="muted">题库覆盖企业、考公、考研共 21 个细分方向，每个方向至少 10 道训练题。</p>
+        <div class="toolbar">
+          <label for="bankMode">类型
+            <select id="bankMode"><option value="all">全部类型</option><option value="enterprise">企业面试</option><option value="public">考公面试</option><option value="postgrad">考研面试</option></select>
+          </label>
+          <label for="bankTarget">方向
+            <select id="bankTarget"><option value="全部">全部方向</option></select>
+          </label>
+          <label for="bankSearch">搜索
+            <input id="bankSearch" placeholder="搜索题目、行业、专业、题型" />
+          </label>
+        </div>
+        <div id="bankCount" class="muted" aria-live="polite"></div>
+      </div>
+      <div id="questionList" class="question-list"></div>
+    </section>
+
+    <section id="favorites" class="page" aria-labelledby="favTitle">
+      <div class="panel">
+        <p class="eyebrow">Review list</p>
+        <h2 id="favTitle">收藏题与错题本</h2>
+        <p class="muted">收藏题用于重点复习，错题本用于回顾低分或没答好的题目。</p>
+        <div class="toolbar two">
+          <button id="showFavBtn" class="btn primary" type="button">查看收藏题</button>
+          <button id="showWrongBtn" class="btn ghost" type="button">查看错题本</button>
+        </div>
+      </div>
+      <div id="favList" class="question-list"></div>
+    </section>
+
+    <section id="calendar" class="page" aria-labelledby="calendarTitle">
+      <div class="panel">
+        <p class="eyebrow">Practice calendar</p>
+        <h2 id="calendarTitle">训练日历</h2>
+        <p class="muted">查看近 30 天训练次数和平均分，帮助形成持续练习习惯。</p>
+      </div>
+      <div id="calendarGrid" class="calendar-grid" aria-label="近三十天训练日历"></div>
+    </section>
+
+    <section id="reports" class="page" aria-labelledby="reportsTitle">
+      <div class="panel">
+        <p class="eyebrow">Reports</p>
+        <h2 id="reportsTitle">我的复盘报告</h2>
+        <p class="muted">登录后可保存并查看个人训练报告。纯前端版数据保存在当前浏览器。</p>
+        <div class="actions">
+          <button id="exportJsonBtn" class="btn ghost" type="button">导出 JSON</button>
+          <button id="exportCsvBtn" class="btn ghost" type="button">导出 CSV</button>
+          <button id="printBtn" class="btn ghost" type="button">打印报告</button>
+        </div>
+      </div>
+      <div id="reportList" class="question-list"></div>
+    </section>
+
+    <section id="dashboard" class="page" aria-labelledby="dashTitle">
+      <div class="panel">
+        <p class="eyebrow">Dashboard</p>
+        <h2 id="dashTitle">数据看板</h2>
+        <p class="muted">展示训练次数、平均分趋势、面试类型分布和能力维度雷达图。</p>
+      </div>
+      <div id="dashboardBox"></div>
+    </section>
+
+    <section id="content" class="page" aria-labelledby="contentTitle">
+      <div class="panel content-note">
+        <p class="eyebrow">Content quality</p>
+        <h2 id="contentTitle">内容说明与长期维护计划</h2>
+        <p>本网站题库根据大学生常见企业面试、结构化面试和考研复试准备场景整理，题目用于训练表达思路，不宣称为任何单位或考试的官方真题。</p>
+        <p>当前题库覆盖企业面试 8 个方向、考公面试 5 个方向、考研面试 8 个方向，每个方向至少 10 道题，后续可继续补充真实面试经验、用户反馈题目和不同专业方向题库。</p>
+        <div class="module-row">
+          <article><h3>短期维护</h3><p>继续补充真实题目、完善评分维度、优化移动端阅读。</p></article>
+          <article><h3>中期扩展</h3><p>增加管理员题库维护页、更多可视化图表和训练目标提醒。</p></article>
+          <article><h3>长期计划</h3><p>接入云数据库和大模型 API，实现跨设备账号与更自然的追问反馈。</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="authDialog">
+    <form method="dialog" class="auth-card">
+      <button class="close" value="cancel" aria-label="关闭登录窗口">×</button>
+      <h2>账号登录 / 注册</h2>
+      <label for="usernameInput">用户名<input id="usernameInput" autocomplete="username" placeholder="请输入用户名" /></label>
+      <label for="passwordInput">密码<input id="passwordInput" type="password" autocomplete="current-password" placeholder="至少 6 位" /></label>
+      <div class="actions">
+        <button id="loginBtn" class="btn primary" type="button">登录</button>
+        <button id="registerBtn" class="btn ghost" type="button">注册</button>
+      </div>
+      <p id="authMsg" class="muted" aria-live="polite"></p>
+    </form>
+  </dialog>
+
+  <dialog id="onboardingDialog">
+    <div class="auth-card onboarding-card">
+      <button id="closeGuideBtn" class="close" type="button" aria-label="关闭新手引导">×</button>
+      <p class="eyebrow">Welcome</p>
+      <h2>第一次使用面试模拟官？</h2>
+      <ol class="guide-list">
+        <li><b>选方向：</b>企业、考公、考研复试均可练。</li>
+        <li><b>开始答：</b>可键盘输入，也可用语音输入。</li>
+        <li><b>看反馈：</b>系统会给出分数、维度和建议。</li>
+        <li><b>做复盘：</b>收藏重点题、加入错题本、查看数据看板。</li>
+      </ol>
+      <div class="actions">
+        <a class="btn primary" href="#sim" id="guideStartLink">开始训练</a>
+        <button id="guideLaterBtn" class="btn ghost" type="button">稍后再看</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
